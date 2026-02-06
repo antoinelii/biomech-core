@@ -42,6 +42,7 @@ target-version = "py312"
 line-length = 88
 indent-width = 4
 
+[tool.ruff.lint]
 select = [
     # pycodestyle
     "E",
